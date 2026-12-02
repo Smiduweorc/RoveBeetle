@@ -9,8 +9,6 @@ client given the wrong credentials does not compile.
 The published client needs Node 22 or later, or Bun 1.4.4 or later.
 `npm run generate` needs Node.
 
-> There are known issues regarding the usage of rove beetle on windows. We intend to fix this first, avoid using rove beetle for now till we give the all clear (if you are on windows).
-
 ## Start
 
 1. Copy this repository, `git init`, then `npm install`.
@@ -79,3 +77,7 @@ colony's chemical signals, so the hosts feed them. RoveBeetle speaks whichever
 of UTCP's eleven protocols a tool uses.
 
 This project was made for some bun web server and LLM clients.
+
+
+## Conversion
+Use [this](https://www.utcp.io/next/api/plugins/communication_protocols/http/src/utcp_http/openapi_converter) if you need to convert from OpenAPI to UTCP.
