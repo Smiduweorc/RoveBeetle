@@ -59,7 +59,7 @@
 	},
 	"devDependencies": {
 		"@commitlint/cli": "^21.2.4",
-		"@commitlint/config-conventional": "^21.2.4",
+		"@commitlint/config-conventional": "^21.3.0",
 		"@eslint/js": "^10.0.1",
 		"@modelcontextprotocol/sdk": "^1.32.2",
 		"@types/node": "^26.6.11",
